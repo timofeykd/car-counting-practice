@@ -1,0 +1,10 @@
+path: data
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: bus
+  1: car
+  2: motorbike
+  3: truck

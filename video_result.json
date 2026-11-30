@@ -1,0 +1,12 @@
+{
+    "video": "video.mp4",
+    "result_video": "result_video.mp4",
+    "model_name": "yolov8n",
+    "model": "runs/detect/runs_compare/yolov8n/weights/best.pt",
+    "frames": 382,
+    "cars_count": 21,
+    "work_time_seconds": 18.75366497039795,
+    "fps_processing": 20.369351836186397,
+    "confidence": 0.35,
+    "line_y": 360
+}
